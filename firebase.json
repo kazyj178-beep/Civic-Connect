@@ -3,16 +3,16 @@
     "platforms": {
       "android": {
         "default": {
-          "projectId": "backend-2a273",
-          "appId": "1:785599037663:android:3163551d446d9e79d6e96a",
-          "fileOutput": "android/app/google-services.json"
+          "projectId": "",
+          "appId": "",
+          "fileOutput": ""
         }
       },
       "dart": {
         "lib/firebase_options.dart": {
-          "projectId": "backend-2a273",
+          "projectId": "",
           "configurations": {
-            "android": "1:785599037663:android:3163551d446d9e79d6e96a"
+            "android": ""
           }
         }
       }
